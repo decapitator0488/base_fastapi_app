@@ -1,4 +1,5 @@
 fastapi
+fastapi-sqlmodel
 uvicorn
 pydantic
 sqlalchemy
